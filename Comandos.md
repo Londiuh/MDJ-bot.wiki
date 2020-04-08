@@ -30,6 +30,5 @@ Alerta: Solo los jugadores que estén en la lista de admins en la configuración
 - !playlist-info - Muestra información sobre el modo de juego de la sala
 ``Uso: !playlist-info``
 
-- **Playlist_ - Cambia el modo manualmente mediante la ID.**
-``Uso: <ID de Playlist> #Puedes ver las IDs en el punto 3``
-[...]
+- **!modo - Cambia el modo manualmente mediante la ID.**
+``Uso: !modo <ID de Playlist>`` [Lista de IDs](https://github.com/Londiuh/MDJ-bot/wiki/Playlist-IDs)
