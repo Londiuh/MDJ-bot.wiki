@@ -30,6 +30,11 @@ Para cambiar la playlist manualmente puedes usar el comando `!modo` seguidamente
 | ------------ | ------------ | Playlist_Ox_Fortnite_B_Solo | ? | [ ] |
 | ------------ | ------------ | Playlist_Ox_Fortnite_B_Duos | ? | [ ] |
 | ------------ | ------------ | Playlist_Ox_Fortnite_B_Squads | ? | [ ] |
+| ------------ | ------------ | Playlist_DefaultSolo_vs_Phoebe | [ ] | [ ] |
+| ------------ | ------------ | Playlist_DefaultDuo_vs_Phoebe | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Phoebe_Solo_PvsB_Apollo | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Phoebe_Duo_PvsB_Apollo | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Phoebe_Squad_PvsB_Apollo | [ ] | [ ] |
 
 ### Modos Creativo
 |  Nombre |   Submodo|   ID| ¿Ha salido?| ¿Disponible?|
@@ -133,13 +138,32 @@ Para cambiar la playlist manualmente puedes usar el comando `!modo` seguidamente
 | Disparo amoroso | Low - Solo | Playlist_Love_Solo | [x] | [ ] |
 | Disparo amoroso | Low - Dúos | Playlist_Love_Duos | [x] | [ ] |
 | Disparo amoroso | Low - Squads | Playlist_Love_Squads | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
+| ------------ | ------------ | Playlist_Mang | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Mang_Squads | [ ] | [ ] |
+| ------------ | ------------ | Playlist_NoMang_Squads | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Mash_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_High | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Higher | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Highest | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Low | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Lower | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Lowest | [x] | [ ] |
+| ------------ | ------------ | Playlist_Music_Med | [x] | [ ] |
+| ------------ | ------------ | Playlist_NowPlaying | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Omaha | [x] | [ ] |
+| ------------ | ------------ | Playlist_Paradise_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Paradise_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Paradise_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Pow_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Pow_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Pow_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Purple_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Purple_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Purple_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Race | [x] | [ ] |
+| ------------ | ------------ | Playlist_Respawn_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Respawn_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Respawn_Squads | [x] | [ ] |
 | ------------ | ------------ | id | [x] | [ ] |
 | ------------ | ------------ | id | [x] | [ ] |
 | ------------ | ------------ | id | [x] | [ ] |
