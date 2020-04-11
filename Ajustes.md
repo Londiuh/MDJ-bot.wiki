@@ -11,8 +11,8 @@ Puedes cambiar los ajustes del bot en `ajustes.json`
 "correo": "",                       - El correo de la cuenta de Epic para el bot.
 "contrasena": "",                   - La contraseña de la cuenta de Epic para el bot.
 
-"unirseinvitaciones": "True",      - Cuando está en False el bot sólo se une a las invitaciones de los admins
-"aceptaramigos": "True",           - Cuando está en False el bot sólo acepta peticiones de amistad de los admins.
+"unirseinvitaciones": "True",       - Cuando está en False el bot sólo se une a las invitaciones de los admins
+"aceptaramigos": "True",            - Cuando está en False el bot sólo acepta peticiones de amistad de los admins.
 "depurar": "False",                 - Para nerds
 
 "Admins": [                         - Los jugadores que estén en esta lista serán admins (Podrán ejecutar comandos y más…)
