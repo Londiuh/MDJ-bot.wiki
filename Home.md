@@ -8,7 +8,7 @@ Bienvenido a la WIKI de MDJ-bot, aquí puedes encontrar información y documenta
 `Tienes que pedir permiso y dar créditos.`
 
 - **¿Puedo entrar a modos de juego no disponibles?**  
-`Si, pero necesitarás poder hacer partidas privadas (aunque te puedes unir a algunos modos con emparejamiento público)`
+`Si, pero necesitarás poder hacer partidas privadas.`
 
 - **¿Por qué el código de MDJ-bot está ofuscado y encriptado?**  
-`Hay muchos script kiddies sueltos que cojen codigo, le cambian los créditos y dicen que lo han hecho ellos.`
+`Hay script kiddies que cojen codigo, le cambian los créditos y dicen que lo han hecho ellos.`
