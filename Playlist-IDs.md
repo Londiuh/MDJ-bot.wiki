@@ -6,6 +6,10 @@ Para cambiar la playlist manualmente puedes usar el comando `!modo` seguidamente
 ###### Por ejemplo: `!modo Playlist_DefaultSolo`
 
 ## Lista de playlist:
+**Aviso:**
+- Esta lista PUEDE estar desactualizada (si Epic añade/quita un modo)
+- Puede que no puedas entrar a algun modo o te cueste más intentos
+- Esta lista contiene modos que nunca han salido
 #### Modos BR
 |  Nombre |   Submodo|   ID| ¿Ha salido?| ¿Disponible?|
 | ------------ | ------------ | ------------ | ------------ | ------------ |
@@ -164,24 +168,81 @@ Para cambiar la playlist manualmente puedes usar el comando `!modo` seguidamente
 | ------------ | ------------ | Playlist_Respawn_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Respawn_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Respawn_Squads | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
-| ------------ | ------------ | id | [x] | [ ] |
+| ------------ | ------------ | Playlist_Respawn_20_Lava | [x] | [ ] |
+| ------------ | ------------ | Playlist_Respawn_20_Sif | [x] | [ ] |
+| Operación: Zona de entrega | ------------ | Playlist_Rumble_Op | [x] | [x] |
+| Operación: Zona de entrega | ------------ | Playlist_Respawn_Op_Playtest | [ ] | Solo devs |
+| ------------ | ------------ | Playlist_Showdown_Respawn_Op | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Close_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Close_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Close_Squads | [x] | [ ] |
+| Arena | ------------ | <abbr title="No te puedes unir a modos competitivos ya que necesitas más IDs">Playlist_Showdown_Solo</abbr> | [x] | [x] |
+| ------------ | ------------ | Playlist_Showdown_Duos | [x] | [x] |
+| ------------ | ------------ | Playlist_Showdown_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Showdown_Trios | [x] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownAlt_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownAlt_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownAlt_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownAlt_Trios | [x] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTesting_Solo | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTesting_Duos | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTesting_Squads | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTesting_Trios | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTournament_Solo | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTournament_Duos | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTournament_Squads | [ ] | [ ] |
+| ------------ | ------------ | Playlist_ShowdownTournament_Trios | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Slide_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Slide_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Slide_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sneaky_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sneaky_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sneaky_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Snipers_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Snipers_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Snipers_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Soaring_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Soaring_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Soaring_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_SolidGold_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_SolidGold_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_SolidGold_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Steady_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Steady_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Steady_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Strategic_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Strategic_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Strategic_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Solo_Respawn | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Duos_Respawn | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Swap_Squads_Respawn | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sword_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sword_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Sword_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Tank_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Tank_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Tank_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Toss_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Toss_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Toss_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Trios | [x] | [ ] |
+| ------------ | ------------ | Playlist_Unvaulted_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Unvaulted_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Unvaulted_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Vamp_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Vamp_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Vamp_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Bounty_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Bounty_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Bounty_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Wax_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_Wax_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_Wax_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_WW_Solo | [x] | [ ] |
+| ------------ | ------------ | Playlist_WW_Duos | [x] | [ ] |
+| ------------ | ------------ | Playlist_WW_Squads | [x] | [ ] |
 
+Aqui tienes una [lista de modos](https://gist.github.com/Londiuh/30e69551f0fadb7f55fed6de93be9568) que he sacado de los servidores de Epic (No están los modos que nunca han salido, pero hay algunos datos que no están en esta lista)
