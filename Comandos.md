@@ -25,6 +25,9 @@ _Cursiva = comando experimental_
 - ~~!españa - ?~~  
 ~~`Uso: !españa`~~
 
+- ~~!gay - ?~~  
+~~`Uso: !gay`~~
+
 - **!expulsar - El bot expulsa de la sala al jugador deseado**  
 `Uso: !expulsar <jugador>`
 
