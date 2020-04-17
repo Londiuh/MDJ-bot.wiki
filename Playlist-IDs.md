@@ -1,9 +1,4 @@
-# Playlist IDs
-
 La playlist es la ID de los modos de juego del Battle Royale.
-
-Para cambiar la playlist manualmente puedes usar el comando `!modo` seguidamente de la playlist. 
-###### Por ejemplo: `!modo Playlist_DefaultSolo`
 
 ## Lista de playlist:
 **Aviso:**
