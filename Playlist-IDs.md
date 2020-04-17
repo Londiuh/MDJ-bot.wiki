@@ -239,5 +239,8 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_WW_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_WW_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_WW_Squads | [x] | [ ] |
+| ------------ | ------------ | Playlist_Arsenic_Solo | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Arsenic_Duos | [ ] | [ ] |
+| ------------ | ------------ | Playlist_Arsenic_Squads | [ ] | [ ] |
 
 Aqui tienes una [lista de modos](https://gist.github.com/Londiuh/30e69551f0fadb7f55fed6de93be9568) que he sacado de los servidores de Epic (No están los modos que nunca han salido, pero hay algunos datos que no están en esta lista)
