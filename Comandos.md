@@ -34,7 +34,7 @@ _Cursiva = comando experimental_
 - **!lider - Da líder al jugador deseado**  
 `Uso: !lider <jugador>`
 
-- !recargar - Recarga los ajustes  
+- _!recargar - Recarga los ajustes_  
 `Uso: !recargar`
 
 ## Comandos de modos de juego
