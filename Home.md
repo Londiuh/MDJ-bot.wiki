@@ -8,4 +8,4 @@ Bienvenido a la WIKI de MDJ-bot, aquí puedes encontrar información y documenta
 `Tienes que pedir permiso y dar créditos.`
 
 - **¿Puedo entrar a modos de juego no disponibles?**  
-`Si, pero necesitarás poder hacer partidas privadas para la mayoría.`
+`Si, pero necesitarás poder hacer partidas privadas para la mayoría. (aunque si muchas personas se unen a esos modos en emparejamiento público podras jugar`
