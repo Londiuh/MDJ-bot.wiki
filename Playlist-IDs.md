@@ -85,20 +85,20 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_Care_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Care_Squads | [x] | [ ] |
 | Camaleón | ------------ | Playlist_ChaCha | [ ] | [ ] |
-| ------------ | ------------ | Playlist_Classic_Solo | [x] | [ ] |
-| ------------ | ------------ | Playlist_Classic_Duos | [x] | [ ] |
-| ------------ | ------------ | Playlist_Classic_Squads | [x] | [ ] |
+| Clásico | ------------ | Playlist_Classic_Solo | [x] | [ ] |
+| Clásico  | ------------ | Playlist_Classic_Duos | [x] | [ ] |
+| Clásico  | ------------ | Playlist_Classic_Squads | [x] | [ ] |
 | Cobalto | ------------ | Playlist_Cobalt_Squads | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Cobalt_Squads_P | [ ] | [ ] |
 | Operación: K.O | ------------ | Playlist_Cobalt_Squads_P_Respawn | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Cobalt_Squads_P_Respawn_Playtest | [ ] | Para devs |
 | ------------ | ------------ | Playlist_Showdown_Cobalt_Squads_P_Respawn | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Crucible_Solo | [ ] | [ ] |
-| ------------ | ------------ | Playlist_DADBRO_Squads | [ ] | [ ] |
+| Rey de la tormenta | ------------ | Playlist_DADBRO_Squads | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Fill_Solo | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Fill_Duos | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Fill_Squads | [ ] | [ ] |
-| ------------ | ------------ | Playlist_Final | [ ] | [ ] |
+| Final | ------------ | Playlist_Final | [ ] | [ ] |
 | Arsenal | ------------ | Playlist_Gungame_Reverse | [x] | [ ] |
 | ------------ | ------------ | Playlist_Ground_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Ground_Duos | [x] | [ ] |
@@ -172,9 +172,9 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_Close_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Close_Squads | [x] | [ ] |
 | Arena | ------------ | <abbr title="No te puedes unir a modos competitivos ya que necesitas más IDs">Playlist_Showdown_Solo</abbr> | [x] | [x] |
-| ------------ | ------------ | Playlist_Showdown_Duos | [x] | [x] |
-| ------------ | ------------ | Playlist_Showdown_Squads | [x] | [ ] |
-| ------------ | ------------ | Playlist_Showdown_Trios | [x] | [ ] |
+| Arena | ------------ | Playlist_Showdown_Duos | [x] | [x] |
+| Arena  | ------------ | Playlist_Showdown_Squads | [x] | [ ] |
+| Arena  | ------------ | Playlist_Showdown_Trios | [x] | [ ] |
 | ------------ | ------------ | Playlist_ShowdownAlt_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_ShowdownAlt_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_ShowdownAlt_Squads | [x] | [ ] |
@@ -183,10 +183,10 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_ShowdownTesting_Duos | [ ] | [ ] |
 | ------------ | ------------ | Playlist_ShowdownTesting_Squads | [ ] | [ ] |
 | ------------ | ------------ | Playlist_ShowdownTesting_Trios | [ ] | [ ] |
-| ------------ | ------------ | Playlist_ShowdownTournament_Solo | [ ] | [ ] |
-| ------------ | ------------ | Playlist_ShowdownTournament_Duos | [ ] | [ ] |
-| ------------ | ------------ | Playlist_ShowdownTournament_Squads | [ ] | [ ] |
-| ------------ | ------------ | Playlist_ShowdownTournament_Trios | [ ] | [ ] |
+| Torneo | ------------ | Playlist_ShowdownTournament_Solo | [ ] | [ ] |
+| Torneo | ------------ | Playlist_ShowdownTournament_Duos | [ ] | [ ] |
+| Torneo | ------------ | Playlist_ShowdownTournament_Squads | [ ] | [ ] |
+| Torneo | ------------ | Playlist_ShowdownTournament_Trios | [ ] | [ ] |
 | ------------ | ------------ | Playlist_Slide_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Slide_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Slide_Squads | [x] | [ ] |
@@ -199,9 +199,9 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_Soaring_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Soaring_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Soaring_Squads | [x] | [ ] |
-| ------------ | ------------ | Playlist_SolidGold_Solo | [x] | [ ] |
-| ------------ | ------------ | Playlist_SolidGold_Duos | [x] | [ ] |
-| ------------ | ------------ | Playlist_SolidGold_Squads | [x] | [ ] |
+| Oro macizo | ------------ | Playlist_SolidGold_Solo | [x] | [ ] |
+| Oro macizo | ------------ | Playlist_SolidGold_Duos | [x] | [ ] |
+| Oro macizo | ------------ | Playlist_SolidGold_Squads | [x] | [ ] |
 | ------------ | ------------ | Playlist_Steady_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Steady_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Steady_Squads | [x] | [ ] |
@@ -223,7 +223,7 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_Toss_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Toss_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Toss_Squads | [x] | [ ] |
-| ------------ | ------------ | Playlist_Trios | [x] | [ ] |
+| Trios | ------------ | Playlist_Trios | [x] | [ ] |
 | ------------ | ------------ | Playlist_Unvaulted_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_Unvaulted_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_Unvaulted_Squads | [x] | [ ] |
@@ -239,8 +239,8 @@ La playlist es la ID de los modos de juego del Battle Royale.
 | ------------ | ------------ | Playlist_WW_Solo | [x] | [ ] |
 | ------------ | ------------ | Playlist_WW_Duos | [x] | [ ] |
 | ------------ | ------------ | Playlist_WW_Squads | [x] | [ ] |
-| ------------ | ------------ | Playlist_Arsenic_Solo | [ ] | [ ] |
-| ------------ | ------------ | Playlist_Arsenic_Duos | [ ] | [ ] |
-| ------------ | ------------ | Playlist_Arsenic_Squads | [ ] | [ ] |
+| Arsénico | ------------ | Playlist_Arsenic_Solo | [ ] | [ ] |
+| Arsénico | ------------ | Playlist_Arsenic_Duos | [ ] | [ ] |
+| Arsénico | ------------ | Playlist_Arsenic_Squads | [ ] | [ ] |
 
 Aqui tienes una [lista de modos](https://gist.github.com/Londiuh/30e69551f0fadb7f55fed6de93be9568) que he sacado de los servidores de Epic (No están los modos que nunca han salido, pero hay algunos datos que no están en esta lista)
