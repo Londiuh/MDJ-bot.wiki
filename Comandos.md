@@ -1,4 +1,6 @@
-Alerta: Solo los jugadores que estén en la lista de admins en la configuración podrán ejecutar estos comandos
+Alerta: 
+- Solo los jugadores que estén en la lista de admins en la configuración podrán ejecutar estos comandos
+- Los comandos se tienen que susurrar al bot (no por el chat de grupo)
 
 **Negrita = el bot necesita líder**  
 _Cursiva = comando experimental_
@@ -22,24 +24,36 @@ _Cursiva = comando experimental_
 - /eliminar - Elimina al jugador deseado de los amigos  
 `Uso: /eliminar <jugador>`
 
+- /emote - El bot hace ese emote  
+`Uso: /emote <ID (eid)>`
+
 - ~~/españa - ?~~  
 ~~`Uso: /españa`~~
-
-- ~~/gay - ?~~  
-~~`Uso: /gay`~~
 
 - **/expulsar - El bot expulsa de la sala al jugador deseado**  
 `Uso: /expulsar <jugador>`
 
+- ~~/gay - ?~~  
+~~`Uso: /gay`~~
+
 - **/lider - Da líder al jugador deseado**  
 `Uso: /lider <jugador>`
+
+- /mochila - Le cambia la mochila al bot  
+`Uso: /mochila <ID (bid)>`
+
+- /privacidad - Cambia la privacidad del grupo actual  
+`Uso: /privacidad <PUBLICO|PRIVADO|AMIGOS|AMIGOSDEAMIGOS>`
 
 - _/recargar - Recarga los ajustes_  
 `Uso: /recargar`
 
+- /skin - Le cambia la skin al bot  
+`Uso: /skin <ID (cid)>`
+
 ## Comandos de modos de juego
 - **/modo - Cambia el modo manualmente mediante la ID.**  
-`Uso: /modo <ID de Playlist>`
+`Uso: /modo <ID de Playlist> | reintentar | gilipollas`
 
 - /playlist-info - Muestra información sobre el modo de juego de la sala  
 `Uso: /playlist-info`
