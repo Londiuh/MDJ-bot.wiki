@@ -25,7 +25,8 @@ Puedes cambiar los ajustes del bot en `ajustes.json`
 "prefijo": "",                      - Determina el prefijo de los comandos.
 "unirseinvitaciones": true,         - Cuando está en False el bot sólo se une a las invitaciones de los admins.
 "aceptaramigos": true,              - Cuando está en False el bot sólo acepta peticiones de amistad de los admins.
-"depurar": false,                   - Para nerds.
+"depurar": false,                   - Activa funciones y comandos de depuración.
+"depurar_respuestas": false,        - Para nerds.
                                     - Los jugadores que estén en esta lista serán admins (Podrán ejecutar comandos y más).
 "Admins": [                         
 	"ElLondiuh",
