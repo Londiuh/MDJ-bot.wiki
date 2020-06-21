@@ -53,9 +53,17 @@ _Cursiva = comando experimental_
 
 ## Comandos de modos de juego
 - **/modo - Cambia el modo manualmente mediante la ID.**  
-`Uso: /modo <ID de Playlist> | reintentar | gilipollas`
+`Uso: /modo <ID de Playlist>`
 
-- /playlist-info - Muestra información sobre el modo de juego de la sala  
+- /playlist-info - Muestra las IDs del modo de juego actual de la sala  
 `Uso: /playlist-info`
+
+## Comandos de depuración
+- **Playlist_ - Cambia el modo manualmente mediante la ID. (no puedes jugar)**  
+`Uso: <Playlist ID>`
+
+- **/aes - Muestra en la consola las claves de encriptación actuales para los PAKs de Fortnite.**  
+`Uso: /aes`
+
 
 También puedes consultar:  [Playlist IDs](https://github.com/Londiuh/MDJ-bot/wiki/Playlist-IDs)
