@@ -1,5 +1,5 @@
 # ⚠️ El exchange code ya no se usa ⚠️ 
-> Lee authorization code 
+> Lee [authorization code](https://github.com/Londiuh/MDJ-bot/wiki/Authorization-code)
 
 Con el nuevo sistema de captcha que puso Epic para iniciar sesión a veces el bot no puede iniciar sesión y tienes que introducir un [exchange code](https://github.com/Londiuh/MDJ-bot/wiki/Exchange-code/) o [authorization code](https://github.com/Londiuh/MDJ-bot/wiki/Authorization-code) para que el bot pueda iniciar sesión.
 
